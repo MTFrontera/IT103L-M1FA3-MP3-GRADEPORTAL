@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MP3: Grade Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card">
+        <h3>MP3: Final Grade Report</h3>
+        <p>Enter subject scores (0-100):</p>
+        
+        <label>Mathematics</label>
+        <input type="number" id="math" value="85">
+        
+        <label>Science</label>
+        <input type="number" id="science" value="90">
+        
+        <label>English</label>
+        <input type="number" id="english" value="88">
+        
+        <button onclick="calculateAverage()" class="btn">Generate Report</button>
+        
+        <div id="gradeResult"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
